@@ -13,7 +13,9 @@ Evidence screenshots live in [`screenshots/`](screenshots/).
 **Expected:** Each product shows its own image.
 **Actual:** Products show a bulldog image instead of the product image.
 **Severity:** Medium
-**Evidence:** `screenshots/bug-01.png`
+**Evidence:**
+
+![bug-01 screenshot](screenshots/bug-01.png)
 **Linked test case:** TC-03
 
 ---
@@ -28,7 +30,11 @@ Evidence screenshots live in [`screenshots/`](screenshots/).
 **Expected:** Last Name accepts text; order can complete.
 **Actual:** Last Name field stays empty; cannot proceed to checkout.
 **Severity:** High
-**Evidence:** `screenshots/bug-02.gif` (original recording: `screenshots/bug-02.webm`)
+**Evidence:**
+
+![bug-02 recording](screenshots/bug-02.gif)
+
+[original webm](screenshots/bug-02.webm)
 **Linked test case:** TC-04
 
 ---
@@ -41,7 +47,11 @@ Evidence screenshots live in [`screenshots/`](screenshots/).
 **Expected:** Item is added; cart badge increments.
 **Actual:** No change; item not added.
 **Severity:** High
-**Evidence:** `screenshots/bug-03.gif` (original recording: `screenshots/bug-03.webm`)
+**Evidence:**
+
+![bug-03 recording](screenshots/bug-03.gif)
+
+[original webm](screenshots/bug-03.webm)
 **Linked test case:** TC-06
 
 ---
@@ -54,7 +64,9 @@ Evidence screenshots live in [`screenshots/`](screenshots/).
 **Expected:** Product list re-orders.
 **Actual:** Order unchanged.
 **Severity:** Medium
-**Evidence:** `screenshots/bug-04.png`
+**Evidence:**
+
+![bug-04 screenshot](screenshots/bug-04.png)
 **Linked test case:** TC-07
 
 ---
@@ -68,7 +80,11 @@ Evidence screenshots live in [`screenshots/`](screenshots/).
 **Expected:** Inventory loads in normal time (<3 s).
 **Actual:** Page appears stalled for ~10 seconds after clicking Login; inventory loads successfully afterwards.
 **Severity:** Medium
-**Evidence:** `screenshots/bug-05.gif` (original recording: `screenshots/bug-05.webm`)
+**Evidence:**
+
+![bug-05 recording](screenshots/bug-05.gif)
+
+[original webm](screenshots/bug-05.webm)
 **Linked test case:** TC-05
 
 ---
@@ -82,7 +98,9 @@ Evidence screenshots live in [`screenshots/`](screenshots/).
 **Expected:** Checkout form opens and order completes.
 **Actual:** Checkout fails — TO COMPLETE (what happens exactly?)
 **Severity:** High
-**Evidence:** `screenshots/bug-06.png`
+**Evidence:**
+
+![bug-06 screenshot](screenshots/bug-06.png)
 **Linked test case:** TC-08
 
 ---
@@ -96,5 +114,7 @@ Evidence screenshots live in [`screenshots/`](screenshots/).
 **Expected:** Invalid postal code rejected (suspected — depends on requirement).
 **Actual:** Accepted; order continues.
 **Severity:** Low
-**Evidence:** `screenshots/bug-07.png`
+**Evidence:**
+
+![bug-07 screenshot](screenshots/bug-07.png)
 **Linked test case:** TC-09
