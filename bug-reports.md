@@ -41,7 +41,7 @@ Evidence screenshots live in [`screenshots/`](screenshots/).
 **Expected:** Item is added; cart badge increments.
 **Actual:** No change; item not added.
 **Severity:** High
-**Evidence:** TO ADD (`screenshots/bug-03.png`)
+**Evidence:** `screenshots/bug-03.gif` (original recording: `screenshots/bug-03.webm`)
 **Linked test case:** TC-06
 
 ---
