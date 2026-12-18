@@ -67,6 +67,10 @@ Evidence screenshots live in [`screenshots/`](screenshots/).
 **Evidence:**
 
 ![bug-04 screenshot](screenshots/bug-04.png)
+
+![bug-04 recording](screenshots/bug-04.gif)
+
+[original webm](screenshots/bug-04.webm)
 **Linked test case:** TC-07
 
 ---
