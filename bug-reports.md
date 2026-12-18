@@ -41,7 +41,7 @@ Evidence screenshots live in [`screenshots/`](screenshots/).
 **Expected:** Item is added; cart badge increments.
 **Actual:** No change; item not added.
 **Severity:** High
-**Evidence:** `screenshots/bug-03.gif` (original recording: `screenshots/bug-03.webm`)
+**Evidence:** TO ADD (`screenshots/bug-03.png`)
 **Linked test case:** TC-06
 
 ---
@@ -68,7 +68,7 @@ Evidence screenshots live in [`screenshots/`](screenshots/).
 **Expected:** Inventory loads in normal time (<3 s).
 **Actual:** Page appears stalled for ~10 seconds after clicking Login; inventory loads successfully afterwards.
 **Severity:** Medium
-**Evidence:** `screenshots/bug-05.png`
+**Evidence:** `screenshots/bug-05.gif` (original recording: `screenshots/bug-05.webm`)
 **Linked test case:** TC-05
 
 ---
