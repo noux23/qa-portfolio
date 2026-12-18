@@ -59,14 +59,15 @@ Evidence screenshots live in [`screenshots/`](screenshots/).
 
 ---
 
-### BUG-05 — [performance_glitch_user] Login stalls loading inventory
+### BUG-05 — [performance_glitch_user] Login takes ~10 seconds to load inventory
 **Steps:**
 1. Login as `performance_glitch_user` / `secret_sauce`
-2. Wait up to 15 seconds for `/inventory.html`
+2. Click Login
+3. Wait for `/inventory.html` to load
 
-**Expected:** Inventory loads in normal time.
-**Actual:** Page stalls loading — TO VERIFY: does it eventually load? Record seconds.
-**Severity:** Medium–High
+**Expected:** Inventory loads in normal time (<3 s).
+**Actual:** Page appears stalled for ~10 seconds after clicking Login; inventory loads successfully afterwards.
+**Severity:** Medium
 **Evidence:** `screenshots/bug-05.png`
 **Linked test case:** TC-05
 

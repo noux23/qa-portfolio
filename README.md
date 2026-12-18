@@ -15,8 +15,7 @@ Manual testing practice against [saucedemo.com](https://www.saucedemo.com/) — 
 | Result | Count | Cases |
 |---|---:|---|
 | Pass | 5 | TC-01, TC-02, TC-10, TC-11, TC-12 |
-| Fail | 6 | TC-03, TC-04, TC-06, TC-07, TC-08, TC-09 |
-| Re-verify | 1 | TC-05 (`performance_glitch_user` load time) |
+| Fail | 7 | TC-03, TC-04, TC-05, TC-06, TC-07, TC-08, TC-09 |
 
 > Different behaviour per demo user profile is by design (the username selects the fixture). Defects are reported inside each profile only.
 
